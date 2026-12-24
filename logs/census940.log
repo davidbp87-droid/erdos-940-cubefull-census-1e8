@@ -1,0 +1,6 @@
+cube_full_count_le_1e8=1645
+T=100000 cube_full=129 representable=78481 nonrep=21519 prop=0.7848100000 longest_nonrep_run=7 [1908,1914]
+T=1000000 cube_full=307 representable=847375 nonrep=152625 prop=0.8473750000 longest_nonrep_run=7 [1908,1914]
+T=10000000 cube_full=713 representable=8881821 nonrep=1118179 prop=0.8881821000 longest_nonrep_run=7 [1908,1914]
+T=100000000 cube_full=1645 representable=91629415 nonrep=8370585 prop=0.9162941500 longest_nonrep_run=7 [1908,1914]
+fnv1a_result_bitset=1d33997251c5ee13

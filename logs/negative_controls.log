@@ -1,0 +1,5 @@
+representable count incremented: verify exit=1 -> OK
+cube-full entry deleted: verify exit=1 -> OK
+longest run altered: verify exit=1 -> OK
+unmutated: verify exit=0 -> OK
+NEGATIVE CONTROLS PASS

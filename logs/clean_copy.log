@@ -1,0 +1,14 @@
+clean copy: /tmp/clean-940
+$ python3 verify.py
+cube_full_list.txt: 1645 values, exact set regenerated + factor-checked
+counts.csv cube-full counts + identities: OK
+pure-Python recomputation up to 1e6 (counts + longest run): OK
+PASS
+verify exit=0
+$ python3 negative_controls.py
+representable count incremented: verify exit=1 -> OK
+cube-full entry deleted: verify exit=1 -> OK
+longest run altered: verify exit=1 -> OK
+unmutated: verify exit=0 -> OK
+NEGATIVE CONTROLS PASS
+negative exit=0

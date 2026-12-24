@@ -1,0 +1,4 @@
+cube_full_list.txt: 1645 values, exact set regenerated + factor-checked
+counts.csv cube-full counts + identities: OK
+pure-Python recomputation up to 1e6 (counts + longest run): OK
+PASS
